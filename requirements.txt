@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+seqeval
+scikit-learn
+tqdm
+numpy
+pandas
+ipykernel

@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# HuggingFace model/data cache
+/.cache/
+cache/
+*.bin
+*.pt
+*.pth
+
+# Model outputs & checkpoints
+runs/
+output/
+checkpoints/
+models/
+saved_models/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & credentials
+.env
+*.json
+
+# Docker build files
+*.tar
